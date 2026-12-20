@@ -19,7 +19,7 @@ If you have any difficulty obtaining a copy of a paper of mine, please email me.
 * [**Proactive transfer admission control for emergency departments**](https://liualyssa.github.io/images/ED_admission.pdf) (Ao et al.), under review (2026).
 * [**Measuring the heterogeneous effect of emergency department boarding on inpatient length of stay: Toward efficient and equitable inpatient bed assignment**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5288627) (Liu et al.), under review (2026).
 * [**Development and validation of machine learning models to identify emergency department patients at increased risk of new or progressive acute kidney injury**](https://www.jacepopen.com/article/S2688-1152(26)00072-X/fulltext) (Hinson et al.), _JACEP Open_ (2026).
-* [**Early clinical deterioration among emergency department boarders**](https://www.annemergmed.com/article/S0196-0644(26)00071-5/fulltext) (with Rizer, Klein, Zhao, Kelen and Hinson), _Annals of Emergency Medicine_ (2026).
+* [**Early clinical deterioration among emergency department boarders**](https://www.annemergmed.com/article/S0196-0644(26)00071-5/fulltext) (Rizer et al.), _Annals of Emergency Medicine_ (2026).
 
 #### Hospital operations, quality, and safety
 * [**Improved intrahospital transport time via proximity-based staff assignments**](https://doi.org/10.1093/jamia/ocaf081) (Sun et al.), _Journal of the American Medical Informatics Association_ (2025).
