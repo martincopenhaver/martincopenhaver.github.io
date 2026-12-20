@@ -41,7 +41,7 @@ If you have any difficulty obtaining a copy of a paper of mine, please email me.
 
 #### Perioperative care
 * [**Head strikes among perioperative personnel in the United States: A mixed methods study**](https://journals.lww.com/anesthesiology/fulltext/2025/11000/head_strikes_among_perioperative_personnel_in_the.16.aspx) (Piersa et al.), _Anesthesiology_ (2025).
-* [**Improving operating room and surgical instrumentation efficiency, safety, and communication via the implementation of emergency laparoscopic cholecystectomy and appendectomy conversion case carts**](http://www.sciencedirect.com/science/article/pii/S2405603017300055) ( Copenhaver et al.), _Perioperative Care and Operating Room Management_ (2017).
+* [**Improving operating room and surgical instrumentation efficiency, safety, and communication via the implementation of emergency laparoscopic cholecystectomy and appendectomy conversion case carts**](http://www.sciencedirect.com/science/article/pii/S2405603017300055) (Copenhaver et al.), _Perioperative Care and Operating Room Management_ (2017).
 * [**Implementation of the Vocera Communication System in a quaternary perioperative environment**](http://link.springer.com/article/10.1007/s10916-016-0652-9) (Friend, Jennings, Levine), _Journal of Medical Systems_ (2017).
 * **Data-driven optimization of operating rooms blocks** (Bertsimas et al.), unpublished (2018).
 
